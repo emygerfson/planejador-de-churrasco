@@ -1,0 +1,338 @@
+body {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .container {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      max-width: 900px;
+      width: 100%;
+      padding: 2.5rem;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .header h1 {
+      color: #2d3748;
+      font-size: 2.5rem;
+      margin: 0 0 0.5rem 0;
+      font-weight: 700;
+    }
+
+    .header p {
+      color: #718096;
+      font-size: 1.1rem;
+      margin: 0;
+    }
+
+    .portion-selector {
+      background: #f7fafc;
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      border: 2px solid #e2e8f0;
+    }
+
+    .portion-selector label {
+      display: block;
+      color: #2d3748;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+    }
+
+    .portion-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .portion-btn {
+      background: #667eea;
+      color: white;
+      border: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .portion-btn:hover {
+      background: #5568d3;
+      transform: scale(1.1);
+    }
+
+    .portion-btn:active {
+      transform: scale(0.95);
+    }
+
+    .portion-display {
+      background: white;
+      padding: 1rem 2rem;
+      border-radius: 10px;
+      border: 2px solid #667eea;
+      min-width: 150px;
+      text-align: center;
+    }
+
+    .portion-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #667eea;
+      line-height: 1;
+    }
+
+    .portion-label {
+      font-size: 0.9rem;
+      color: #718096;
+      margin-top: 0.25rem;
+    }
+
+    .shopping-list {
+      background: #f7fafc;
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .category {
+      margin-bottom: 2rem;
+    }
+
+    .category:last-child {
+      margin-bottom: 0;
+    }
+
+    .category-title {
+      color: #2d3748;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 3px solid #667eea;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1rem;
+      background: white;
+      border-radius: 10px;
+      margin-bottom: 0.5rem;
+      transition: all 0.2s ease;
+      border: 2px solid transparent;
+    }
+
+    .item:hover {
+      border-color: #667eea;
+      transform: translateX(5px);
+    }
+
+    .item-name {
+      color: #2d3748;
+      font-weight: 500;
+      font-size: 1rem;
+    }
+
+    .item-quantity {
+      color: #667eea;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .price-input {
+      width: 80px;
+      padding: 0.4rem;
+      border: 2px solid #e2e8f0;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+
+    .price-input:focus {
+      outline: none;
+      border-color: #667eea;
+    }
+
+    .price-display {
+      color: #48bb78;
+      font-weight: 700;
+      font-size: 1rem;
+      min-width: 80px;
+      text-align: right;
+    }
+
+    .total-section {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: white;
+      text-align: center;
+    }
+
+    .total-label {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      opacity: 0.9;
+    }
+
+    .total-amount {
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .market-selector {
+      background: #f7fafc;
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border: 2px solid #e2e8f0;
+    }
+
+    .market-selector label {
+      display: block;
+      color: #2d3748;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+    }
+
+    .market-buttons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .market-btn {
+      background: white;
+      color: #2d3748;
+      border: 2px solid #e2e8f0;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .market-btn:hover {
+      border-color: #667eea;
+      transform: translateY(-2px);
+    }
+
+    .market-btn.active {
+      background: #667eea;
+      color: white;
+      border-color: #667eea;
+    }
+
+    .item-details {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex: 1;
+    }
+
+    .print-btn {
+      background: #48bb78;
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .print-btn:hover {
+      background: #38a169;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(72, 187, 120, 0.4);
+    }
+
+    .print-btn:active {
+      transform: translateY(0);
+    }
+
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+
+      .container {
+        box-shadow: none;
+        max-width: 100%;
+      }
+
+      .portion-selector,
+      .print-btn {
+        display: none;
+      }
+
+      .item:hover {
+        transform: none;
+        border-color: transparent;
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 1rem;
+      }
+
+      .container {
+        padding: 1.5rem;
+      }
+
+      .header h1 {
+        font-size: 2rem;
+      }
+
+      .portion-controls {
+        gap: 1rem;
+      }
+
+      .portion-btn {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+      }
+
+      .portion-number {
+        font-size: 2rem;
+      }
+    }

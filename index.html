@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Planejador de Churrasco</title>
+  </head>
+  <body>
+   <div class="container">
+   <div class="header">
+    <h1 id="main-title">🔥 Lista de Churrasco</h1>
+    <p id="subtitle">Planeje seu churrasco perfeito</p>
+   </div>
+   <div class="portion-selector"><label for="portions">Número de Pessoas:</label>
+    <div class="portion-controls"><button class="portion-btn" id="decrease-btn" aria-label="Diminuir porções">−</button>
+     <div class="portion-display">
+      <div class="portion-number" id="portion-number">
+       10
+      </div>
+      <div class="portion-label">
+       pessoas
+      </div>
+     </div><button class="portion-btn" id="increase-btn" aria-label="Aumentar porções">+</button>
+    </div>
+   </div>
+   <div class="market-selector"><label>🏪 Selecione o Mercado para Comparar Preços:</label>
+    <div class="market-buttons"><button class="market-btn active" data-market="custom">Preços Personalizados</button> <button class="market-btn" data-market="carrefour">Carrefour</button> <button class="market-btn" data-market="extra">Extra</button> <button class="market-btn" data-market="assai">Assaí</button>
+    </div>
+   </div>
+   <div class="total-section">
+    <div class="total-label">
+     💰 Custo Total Estimado
+    </div>
+    <div class="total-amount" id="total-amount">
+     R$ 0,00
+    </div>
+   </div>
+   <div class="shopping-list" id="shopping-list"><!-- Lista será gerada dinamicamente -->
+   </div><button class="print-btn" id="print-btn"> <span>🖨️</span> <span id="button-print-text">Imprimir Lista</span> </button>
+  </div>
+  </body>
+  <script src="script.js"></script>
+</html>
